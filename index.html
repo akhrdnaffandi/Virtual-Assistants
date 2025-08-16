@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css"/>
+    <link rel="stylesheet" href="css/style.css">
+    <title>VA | Beta</title>
+  </head>
+  <body>
+    <div class="container">
+      <h2>Virtual Assistant</h2>
+      <p>Klik tombol untuk mengobrol.</p>
+      <div id="soal"></div>
+      <p class="btn-container">
+        <button type="button" onclick="runSpeechRecognition()">
+          <i class="fas fa-headset fa-2x" style="color: rgb(195, 195, 195);"></i>
+        </button>
+        <br />
+        <span id="action"></span>
+      </p>
+      <div id="output" class="robot-mouth">
+        <div class="line"></div>
+      </div>      
+    </div>
+
+    <script src="js/script.js"></script>
+    <script src="js/responsivevoice.js"></script>
+
+    <!-- API yt = AIzaSyDfGO2JaxL1l2LeHBMczdOwlmDSx9fwBRk -->
+
+  </body>
+</html>
